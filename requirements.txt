@@ -1,0 +1,10 @@
+streamlit
+yfinance
+pandas
+numpy
+scikit-learn
+plotly
+xgboost
+feedparser
+vaderSentiment
+deep-translator
